@@ -1,0 +1,31 @@
+{
+  "files": {
+    "main.css": "/static/css/main.69fe0bb2.css",
+    "main.js": "/static/js/main.dcc7c330.js",
+    "static/js/453.44b52d1e.chunk.js": "/static/js/453.44b52d1e.chunk.js",
+    "static/media/mehrshad-smartphone.jpg": "/static/media/mehrshad-smartphone.8c88d23ed3326364e5ab.jpg",
+    "static/media/smartphone.jpg": "/static/media/smartphone.74de92116a5b6386c6d9.jpg",
+    "static/media/aviv-smartwatch.jpg": "/static/media/aviv-smartwatch.6f64fb31f0041df689ee.jpg",
+    "static/media/fancy-covers.jpg": "/static/media/fancy-covers.66fb4466807f98755755.jpg",
+    "static/media/majhi-tablet.jpg": "/static/media/majhi-tablet.b25a7c77f7ceb6350551.jpg",
+    "static/media/white-tablet.jpg": "/static/media/white-tablet.c261359dcfc972f719d1.jpg",
+    "static/media/smartwatch.jpg": "/static/media/smartwatch.efa4f9c17e2c6f7f79cc.jpg",
+    "static/media/phone-covers.jpg": "/static/media/phone-covers.5c51730773e329c72e9e.jpg",
+    "static/media/tiny-smartwatch.jpg": "/static/media/tiny-smartwatch.f2a23c7392564adb26fd.jpg",
+    "static/media/blue-cover.jpg": "/static/media/blue-cover.96b6f374c3d58f90a1df.jpg",
+    "static/media/picipo-smartphone.jpg": "/static/media/picipo-smartphone.2396b8840ed3c79bfca3.jpg",
+    "static/media/regeci-tablet.jpg": "/static/media/regeci-tablet.eca9347326de3d1de14a.jpg",
+    "static/media/Z85-smartphone.jpg": "/static/media/Z85-smartphone.52c0245641bfac023a2a.jpg",
+    "static/media/herobanner.jpg": "/static/media/herobanner.d94d3b91495ea9648a40.jpg",
+    "static/media/instagramicon.png": "/static/media/instagramicon.7e0e9328052c01c7531d.png",
+    "static/media/logo.svg": "/static/media/logo.168aceb705cddda14aa6044413143aed.svg",
+    "index.html": "/index.html",
+    "main.69fe0bb2.css.map": "/static/css/main.69fe0bb2.css.map",
+    "main.dcc7c330.js.map": "/static/js/main.dcc7c330.js.map",
+    "453.44b52d1e.chunk.js.map": "/static/js/453.44b52d1e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.69fe0bb2.css",
+    "static/js/main.dcc7c330.js"
+  ]
+}
